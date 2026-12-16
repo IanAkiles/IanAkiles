@@ -57,3 +57,10 @@
 </table>
 
 <img src="assets/footer.svg" alt="Vá construir alguma coisa." width="100%" />
+
+### Projetos em texto
+
+- [SaaS para barbearia](https://github.com/IanAkiles/SaaS)
+- [Rede Neural Quântica](https://github.com/IanAkiles/Rede-Neural-Quantica)
+- [Relógio Digital](https://github.com/IanAkiles/relogio-digital-python)
+- [Gráfico de Despesas](https://github.com/IanAkiles/grafico_despesas)
